@@ -32,6 +32,11 @@ Morse code is still used today in emergency situations because it is simple and 
 ## References
 - https://en.wikipedia.org/wiki/Morse_code
 - https://www.britannica.com/topic/Morse-Code
+  
+## Examples
+A=.-
+B=-..
+SOS=...---...
 
 ## conclusion
 morse corde is still used in emergencies today.
